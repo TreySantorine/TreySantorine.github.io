@@ -1,0 +1,65 @@
+---
+# ===============================
+# TEACHING PAGE (teaching.qmd)
+# Filled in from your CV (November 2026). Keep it in step with your CV.
+#
+# ABOUT COMMENTS
+# Comments are notes for you. They never show on your website.
+#   PART 1: the settings, between the two --- lines (where you are now)
+#           A comment starts with #
+#   PART 2: the page text, below the second ---
+#           A comment is wrapped like this: <!-- your comment -->
+# ===============================
+title: "Teaching"
+---
+
+<!--
+  TEACHING PHILOSOPHY
+  The paragraph below is drawn from the descriptions in your CV.
+  You wrote a teaching philosophy for the Teaching Academy: consider
+  replacing this with 2 to 4 sentences from it.
+-->
+
+I have taught sociology and statistics at the University of Miami and inside a county jail. Across settings, my teaching is built on active learning and discussion, working with real social science data, and trauma-informed pedagogy that takes students' lives and learning environments seriously.
+
+## Instructor of record
+
+### Applied Statistics
+University of Miami · Fall 2026
+
+Descriptive and inferential statistics, from probability and sampling distributions through hypothesis testing and regression. Students work with real social science data, learn statistical software and reproducible workflows, and practice explaining results to non-technical audiences.
+
+### Sociological Perspectives
+MetroWest Detention Center (men's facility), Miami · 2025 <!-- FIXME: your CV says "Dec. 2025 – Apr. 2025"; check the dates -->
+
+An introductory sociology course taught inside a jail. I designed all course materials around the constraints of the setting, using trauma-informed teaching and examples relevant to carceral life to build discussion about social structures, inequality, and justice.
+
+### Introduction to Sociology
+University of Miami · 2025
+
+Core sociological concepts, theories, and research methods, taught through active learning and discussion, with an introduction to survey design and data interpretation.
+
+## Teaching assistant
+
+**University of Miami**, 2023–2024: Gender & Society (two semesters), Medical Sociology (two semesters), Criminological Theory
+
+**Florida Atlantic University**, 2021–2023: Drugs & Society (three semesters), Social Problems
+
+## Guest lectures
+
+- "Emotions in Qualitative Research." Qualitative Methods (621), Dr. Kim-Phuong Truong-Vu, University of Miami, April 2025
+- "Drug Policy in the 21st Century." Sociology of Drug Use (301), Dr. Jan Sokol-Katz, University of Miami, December 2024
+- "Politics & the Economy." Introduction to Sociology (101), Olivia Yoh, March 2023 <!-- FIXME: CV says University of Miami, but you were at FAU in March 2023; check -->
+- "Capitalism & Substance Use." Drugs & Society (321), Dr. Philip Hough, Florida Atlantic University, March and November 2022
+
+## Teaching training
+
+- **Certified Instructor and Trainer**, [The Carpentries](https://carpentries.org), 2024–present: teaching researchers foundational coding and data skills in R, Python, the command line, and Git
+- **Teaching Academy Fellow**, University of Miami, Fall 2024: a semester-long program in teaching excellence, including a supervised, evaluated teaching session and a teaching portfolio
+
+<!--
+  OPTIONAL: SYLLABI
+  To share a syllabus: make a "files" folder, upload the PDF there,
+  and add a line under the course, like this:
+  [Syllabus (PDF)](files/applied-statistics-syllabus.pdf)
+-->

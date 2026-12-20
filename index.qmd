@@ -15,7 +15,7 @@
 #           (In Part 2, a line starting with # becomes a heading.)
 # ===============================
 title: "Trey Santorine"                
-subtitle: "Doctoral Candidate, Department of Sociology & Criminology, University of Miami" # FIXME
+subtitle: "Doctoral Candidate, Department of Sociology & Criminology, University of Miami"
 
 # ---- YOUR PHOTO ---
 # 1. On GitHub, open the "images" folder.
@@ -24,22 +24,28 @@ subtitle: "Doctoral Candidate, Department of Sociology & Criminology, University
 # 3. Change the line below to match your file name EXACTLY,
 #    including capital letters and the ending (.jpg, .png).
 #    Example: images/jane-doe.jpg
-image: images/profile.svg                              # FIXME
+image: images/headshot.jpg
 
 about:
   template: jolla      # Layout. Other options: trestles, solana, marquee, broadside https://quarto.org/docs/websites/website-about.html
   image-shape: round   # Other options: rounded, rectangle
-  image-alt: type your alt text
+  image-alt: "Portrait of Trey Santorine"
   links:               # Buttons under your photo. Delete any you don't use.
-    - icon: github
-      text: GitHub
-      href: https://github.com/YOUR-USERNAME          # FIXME
-    - icon: linkedin                                  
-      text: LinkedIn
-      href: https://www.linkedin.com/in/YOUR-NAME    # FIXME 
     - icon: envelope
       text: Email
-      href: mailto:you@ufl.edu                         # FIXME
+      href: mailto:tsantorine@miami.edu
+    - icon: file-earmark-text
+      text: CV
+      href: cv.qmd
+    - icon: github
+      text: GitHub
+      href: https://github.com/TreySantorine
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0009-0000-4977-6414
+    # - icon: linkedin                                # FIXME: add your LinkedIn link, then delete the # on these 3 lines
+    #   text: LinkedIn
+    #   href: https://www.linkedin.com/in/YOUR-NAME
 ---
 
 <!-- You are now in PART 2: the page text. Comments look like this one. -->
@@ -73,18 +79,20 @@ about:
   More: https://quarto.org/docs/authoring/markdown-basics.html
 -->
 
-I'm a doctoral candidate in the [Department of Sociology & Criminology](https://www.ufl.edu) at the University of Miami. I study how people experiencing homelessness interact with healthcare, social services and the criminal legal system.  
+I'm a doctoral candidate in the [Department of Sociology & Criminology](https://sociology.as.miami.edu/) at the University of Miami. I study how people experiencing homelessness navigate healthcare, social services, and the criminal legal system.
 
-I use a varied and mixed methodological toolkit that includes qualitative, quantitative and community-engaged methods. 
+My work draws on a mixed-methods toolkit: ethnographic participant observation, in-depth interviews, and content analysis, alongside quantitative approaches such as multiple regression, and community-engaged research.
 
-I have conducted research using ethnographic participant observation, in-depth qualitative interviewing, content analysis and have used multiple regression. [your methods or tools, e.g. field surveys, R, GIS] to [what you do with them].
+Before graduate school, I worked as a sommelier and general manager of a fine dining restaurant in West Palm Beach, Florida.
 
-Before grad school, I worked as a sommelier and general manager of a fine dining restaurant in West Palm Beach, Florida.
+[More about my research →](research.qmd)
 
 ## Find my work
 
-- [Google Scholar](https://scholar.google.com) <!-- FIXME: your profile link, or delete -->
-- [ORCID](https://orcid.org) <!-- FIXME: your ORCID link, or delete -->
+- [ORCID](https://orcid.org/0009-0000-4977-6414)
+<!-- FIXME: add Google Scholar when you have a profile:
+- [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID)
+-->
 
 <!--
   ORGANIZING YOUR WEBSITE

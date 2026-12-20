@@ -32,54 +32,79 @@ title: "Research"
   Short is better: 1 or 2 paragraphs is plenty.
 -->
 
-[Write a few sentences about what you study and why it matters to you.]
+Homelessness sits at the intersection of several institutions that rarely coordinate with one another: hospitals and clinics, shelters and social service agencies, police, courts, and jails. My research asks how people experiencing homelessness move between these systems, and how those encounters shape their health, their access to housing and support, and their exposure to criminalization.
 
-[Optional: a second paragraph about how you got here, or where you want to take this work.]
+I'm especially interested in the everyday side of these institutions: how frontline workers make decisions, how people without housing make sense of and work around the systems meant to serve or manage them, and how policy plays out on the ground.
+
+<!-- FIXME: optional second paragraph, e.g. how you came to this work,
+     your fieldwork sites (Miami? West Palm Beach?), or your dissertation. -->
+
+## Research areas
+
+**Homelessness and health.** How people experiencing homelessness access, or are kept from, medical care, and what happens when the emergency room becomes a primary point of contact.
+
+**Social services.** How shelters, outreach teams, and service agencies sort, support, and sanction the people who rely on them.
+
+**The criminal legal system.** How policing, citations, and jail stays intersect with housing instability and the pathways in and out of homelessness.
+
+## Approach
+
+I use a mixed-methods toolkit matched to the question at hand:
+
+- **Ethnographic participant observation** in the places where people and institutions meet
+- **In-depth qualitative interviews** with people experiencing homelessness and the workers who serve them
+- **Content analysis** of policy, media, and organizational documents
+- **Quantitative analysis**, including multiple regression
+- **Community-engaged research** in partnership with local organizations
 
 <!--
   ADD A PICTURE (optional)
-  A photo from the field, the lab, or a figure from your work.
-  Right now this shows a placeholder image.
-
-  TO USE YOUR OWN:
-  1. On GitHub, open the "images" folder.
-  2. Click "Add file" > "Upload files" and drag in your picture.
-  3. In the line below, change images/placeholder.svg to your
-     file name EXACTLY (e.g. images/field-site.jpg).
-
-  WHAT EACH PART DOES:
-  [ ]          the caption shown under the picture (this helps people who use screen readers.)
-  ( )          the picture's file name
-  fig-alt      a description for people using screen readers
-  width        how big it is: try 40%, 60%, 100%
-  fig-align    where it sits: left, center, or right
-
-  DON'T WANT A PICTURE? Delete the line below.
+  A photo from the field (with permission, and nobody identifiable
+  without consent) or a figure from your work.
+  1. Upload it to the "images" folder.
+  2. Below this box, delete the two comment lines just above and
+     just below the picture line, so the picture shows.
+  3. Change images/placeholder.svg to your file name EXACTLY.
   More picture options: https://quarto.org/docs/authoring/figures.html
 -->
-
+<!--
 ![Caption: where or what this is](images/placeholder.svg){fig-alt="Describe the picture here" width="60%" fig-align="center"}
+-->
+
+<!--
+  DISSERTATION / CURRENT PROJECTS
+  When you're ready, delete the opening and closing comment lines
+  around this section. Example format:
+
+## Current projects
+
+### Dissertation: [Working title]
+One or two sentences: the question, the setting, and the methods.
+Committee: Name (chair), Name, Name.
+
+### [Project name]
+One or two sentences. Collaborators: Name, Name.
+-->
+
+<!--
+  PUBLICATIONS AND PRESENTATIONS
+  Same as above: delete the opening and closing comment lines to show it.
+  Put your name in bold so it's easy to spot. Example format:
+
+## Publications
+
+**Santorine, T.** and Coauthor, A. (2026). "Article title." *Journal Name* 12(3): 45-67. [Link](https://doi.org/...)
+
+## Presentations
+
+**Santorine, T.** (2026). "Talk title." Annual Meeting of the American Society of Criminology, City, ST.
+-->
 
 ## Find my work
 
-<!--
-  Link to the places where your work lives. Delete any you don't use.
-  Don't have these yet? They're free and take a few minutes:
-  - ORCID: a permanent ID that links all your work to you, even if
-    your name changes. Get one: https://orcid.org/register
-  - Google Scholar profile: https://scholar.google.com/citations
-  To make a link: [text people see](https://the-web-address)
--->
-
-- [ORCID](https://orcid.org/0000-0000-0000-0000) <!-- FIXME -->
-- [Google Scholar](https://scholar.google.com) <!-- FIXME -->
-- [GitHub](https://github.com/YOUR-USERNAME) <!-- FIXME: your code -->
-
-<!--
-  WANT TO ADD MORE LATER?
-  As your work grows, you can add sections like these:
-  ## Projects
-  ## Publications
-  ## Presentations
-  Each one starts with ## and a name.
+- [ORCID](https://orcid.org/0009-0000-4977-6414)
+- [GitHub](https://github.com/TreySantorine)
+- [Curriculum Vitae](cv.qmd)
+<!-- FIXME: add Google Scholar when you have a profile:
+- [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID)
 -->

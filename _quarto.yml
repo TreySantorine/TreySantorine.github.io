@@ -16,18 +16,18 @@ project:
   type: website
 
 website:
-  title: "Trey Santorine"                          # FIXME: shows in the top-left corner
-  site-url: "https://TreySantorine.github.io" # FIXME: your GitHub username
+  title: "Trey Santorine"                          # shows in the top-left corner
+  site-url: "https://TreySantorine.github.io"
 
   # ---- EXTRA SITE OPTIONS (optional) ------
   # To turn one on, delete the # at the start of that line only.
   # All site options: https://quarto.org/docs/reference/projects/websites.html
-   favicon: images/favicon.png      # small icon in the browser tab
+  favicon: images/favicon.svg      # small icon in the browser tab
   # search: false                    # hide the search box (on by default)
-  # back-to-top-navigation: true     # "Back to top" link on long pages
-   page-navigation: true            # Next/Previous links between pages
+  back-to-top-navigation: true     # "Back to top" link on long pages
+  page-navigation: true            # Next/Previous links between pages
   # reader-mode: true                # button that hides the menu for easy reading
-   open-graph: true                 # nicer previews when your link is shared
+  open-graph: true                 # nicer previews when your link is shared
   # repo-url: https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io
   # repo-actions: [source]           # "View source" link (needs repo-url above)
 
@@ -51,17 +51,17 @@ website:
         text: Research
       - href: cv.qmd
         text: CV
-      # - href: teaching.qmd
-      #   text: Teaching
+      - href: teaching.qmd
+        text: Teaching
     right:
       - icon: github
-        href: https://github.com/YOUR-USERNAME   # FIXME
+        href: https://github.com/TreySantorine
         aria-label: GitHub
       - icon: envelope
-        href: mailto:you@ufl.edu                 # FIXME
+        href: mailto:tsantorine@miami.edu
         aria-label: Email
   page-footer:
-    left: "© 2026 Your Name"                     # FIXME
+    left: "© 2026 Trey Santorine"
     right: "Built with [Quarto](https://quarto.org)"
 
 # ---- YOUR SITE'S LOOK -----------------------
