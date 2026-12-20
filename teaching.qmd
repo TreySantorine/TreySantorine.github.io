@@ -20,7 +20,10 @@ title: "Teaching"
   replacing this with 2 to 4 sentences from it.
 -->
 
-I have taught sociology and statistics at the University of Miami and inside a county jail. In both settings, I emphasize active learning and discussion, real social science data, and trauma-informed pedagogy.
+I have taught sociology and statistics at the University of Miami and inside a county jail. In both settings, I emphasize active learning, discussion, and work with real social science data.
+
+<!-- TODO: trauma-informed pedagogy was removed here and from the Sociological
+     Perspectives course below. Update and add it back later. -->
 
 ## Instructor of record
 
@@ -34,7 +37,7 @@ Descriptive and inferential statistics, from probability and sampling distributi
 ### Sociological Perspectives
 MetroWest Detention Facility (men's facility), Miami · December 2024 – April 2025
 
-An introductory sociology course taught inside a jail. I designed all course materials around the constraints of the setting, using trauma-informed teaching and examples relevant to carceral life to build discussion about social structures, inequality, and justice.
+An introductory sociology course taught inside a jail. I designed all course materials around the constraints of the setting, using examples relevant to carceral life to build discussion about social structures, inequality, and justice.
 
 ### Introduction to Sociology (SOC 101)
 University of Miami · Spring and Fall 2025
