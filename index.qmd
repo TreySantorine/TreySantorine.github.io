@@ -14,8 +14,8 @@
 #           A comment is wrapped like this: <!-- your comment -->
 #           (In Part 2, a line starting with # becomes a heading.)
 # ===============================
-title: "Your Name"                 # FIXME
-subtitle: "PhD/MS Student, Your Department, University of Florida" # FIXME
+title: "Trey Santorine"                
+subtitle: "Doctoral Candidate, Department of Sociology & Criminology, University of Miami" # FIXME
 
 # ---- YOUR PHOTO ---
 # 1. On GitHub, open the "images" folder.
@@ -58,11 +58,6 @@ about:
   - Get an ORCID iD so your work is linked to you: https://orcid.org
 -->
 
-::: {.callout-warning}
-## FIXME: This site is still the template
-Replace the placeholder text on each page, then delete this box (everything from `::: {.callout-warning}` to the closing `:::`).
-:::
-
 <!--
   FORMATTING CHEAT SHEET
   The text below already uses each of these. Look at how it is
@@ -78,11 +73,13 @@ Replace the placeholder text on each page, then delete this box (everything from
   More: https://quarto.org/docs/authoring/markdown-basics.html
 -->
 
-Hi! I'm a **[PhD/MS] student** in the [Your Department](https://www.ufl.edu) at the University of Florida. I study **[your topic]**, and I'm interested in *[one big question you want to answer]*.
+I'm a doctoral candidate in the [Department of Sociology & Criminology](https://www.ufl.edu) at the University of Miami. I study how people experiencing homelessness interact with healthcare, social services and the criminal legal system.  
 
-I use [your methods or tools, e.g. field surveys, R, GIS] to [what you do with them].
+I use a varied and mixed methodological toolkit that includes qualitative, quantitative and community-engaged methods. 
 
-Before grad school, I [one line about where you came from].
+I have conducted research using ethnographic participant observation, in-depth qualitative interviewing, content analysis and have used multiple regression. [your methods or tools, e.g. field surveys, R, GIS] to [what you do with them].
+
+Before grad school, I worked as a sommelier and general manager of a fine dining restaurant in West Palm Beach, Florida.
 
 ## Find my work
 
