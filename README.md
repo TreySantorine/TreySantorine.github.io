@@ -15,7 +15,8 @@ Built with [Quarto](https://quarto.org) and published by GitHub Actions to GitHu
 | `teaching.qmd` | Teaching |
 | `cv.qmd`, `cv.pdf` | CV page and the PDF it shows (web copy, phone number removed) |
 | `_quarto.yml` | Site settings and menu |
-| `custom.scss` | Colors and fonts |
+| `custom.scss` | Colors and fonts (on top of the Lux theme) |
+| `styles.css`, `reveal.html` | Research area cards and the fade-in on scroll |
 
 To preview locally: `quarto preview`
 
