@@ -24,12 +24,12 @@ I have taught sociology and statistics at the University of Miami and inside a c
 
 ## Instructor of record
 
-### Applied Statistics for Journalism and Media Management (JMM 285)
+### Applied Statistics
 University of Miami · Fall 2026
 
 Descriptive and inferential statistics, from probability and sampling distributions through hypothesis testing and regression. Students work with real social science data, learn statistical software and reproducible workflows, and practice explaining results to non-technical audiences.
 
-[[Syllabus (PDF)]{.bi .bi-file-earmark-pdf}](files/syllabus-jmm285-applied-statistics-fall-2026.pdf){.btn .btn-outline-dark .btn-sm}
+[[Syllabus (PDF)]{.bi .bi-file-earmark-pdf}](files/syllabus-applied-statistics-fall-2026.pdf){.btn .btn-outline-dark .btn-sm}
 
 ### Sociological Perspectives
 MetroWest Detention Facility (men's facility), Miami · December 2024 – April 2025
