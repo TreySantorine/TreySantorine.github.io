@@ -20,7 +20,7 @@ title: "Teaching"
   replacing this with 2 to 4 sentences from it.
 -->
 
-I have taught sociology and statistics at the University of Miami and inside a county jail. Across settings, my teaching is built on active learning and discussion, working with real social science data, and trauma-informed pedagogy that takes students' lives and learning environments seriously.
+I have taught sociology and statistics at the University of Miami and inside a county jail. In both settings, I emphasize active learning and discussion, real social science data, and trauma-informed pedagogy.
 
 ## Instructor of record
 
@@ -51,8 +51,8 @@ Core sociological concepts, theories, and research methods, taught through activ
 
 ## Teaching training
 
-- **Certified Software Carpentry Instructor**, [The Carpentries](https://carpentries.org), 2024–present: teaching researchers foundational coding and data skills in R, Python, the command line, and Git
-- **Teaching Academy Fellow**, University of Miami, Fall 2024: a semester-long program in teaching excellence, including a supervised, evaluated teaching session and a teaching portfolio
+- **Certified Software Carpentry Instructor**, [The Carpentries](https://carpentries.org), 2024–present: teaching researchers foundational coding and data skills in R, Python, the command line, and Git.
+- **Teaching Academy Fellow**, University of Miami, Fall 2024: a semester-long fellowship with a supervised, evaluated teaching session and a teaching portfolio.
 
 <!--
   SYLLABI

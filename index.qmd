@@ -82,7 +82,7 @@ about:
 
 I'm a doctoral candidate in the [Department of Sociology & Criminology](https://sociology.as.miami.edu/) at the University of Miami. I study how people experiencing homelessness navigate healthcare, social services, and the criminal legal system. My dissertation examines Florida's statewide law criminalizing unsheltered homelessness (HB 1365) and how it is reshaping local governance.
 
-My work draws on a mixed-methods toolkit: ethnographic participant observation, in-depth interviews, and content analysis, alongside quantitative approaches such as multiple regression, and community-engaged research.
+I use qualitative, quantitative, spatial, and community-engaged methods, from ethnographic fieldwork and in-depth interviews to multilevel and spatial statistical models.
 
 Before graduate school, I worked as a sommelier and general manager of a fine dining restaurant in West Palm Beach, Florida.
 
