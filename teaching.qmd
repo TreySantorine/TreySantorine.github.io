@@ -45,13 +45,6 @@ Core sociological concepts, theories, and research methods, taught through activ
 
 **Florida Atlantic University**, 2021–2023: Drugs & Society (three semesters), Social Problems
 
-## Guest lectures
-
-- "Emotions in Qualitative Research." Qualitative Methods (621), Dr. Kim-Phuong Truong-Vu, University of Miami, April 2025
-- "Drug Policy in the 21st Century." Sociology of Drug Use (301), Dr. Jan Sokol-Katz, University of Miami, December 2024
-- "Politics & the Economy." Introduction to Sociology (101), Olivia Yoh, University of Miami, March 2024
-- "Capitalism & Substance Use." Drugs & Society (321), Dr. Philip Hough, Florida Atlantic University, March and November 2022
-
 ## Teaching training
 
 - **Certified Instructor and Trainer**, [The Carpentries](https://carpentries.org), 2024–present: teaching researchers foundational coding and data skills in R, Python, the command line, and Git
