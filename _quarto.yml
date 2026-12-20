@@ -65,7 +65,7 @@ website:
         aria-label: Email
   page-footer:
     left: "© 2026 Trey Santorine"
-    right: "Built with [Quarto](https://quarto.org)"
+    right: "Built with [Quarto](https://quarto.org) · [Source on GitHub](https://github.com/TreySantorine/TreySantorine.github.io)"
 
 # ---- YOUR SITE'S LOOK -----------------------
 # Two pieces work together:
@@ -85,7 +85,9 @@ format:
       - lux
       - custom.scss
     css: styles.css                  # research cards and other extras
-    include-after-body: reveal.html  # gentle fade-in as you scroll
+    include-after-body: reveal.html  # gentle fade-in as you scroll; delete this line to turn it off
+    filters:
+      - _strip-comments.lua          # keeps your <!-- notes --> off the published pages
 
     # ---- EXTRA PAGE OPTIONS (optional) ----
     # To turn one on, delete the # at the start of that line only.

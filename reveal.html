@@ -1,12 +1,7 @@
-<!--
-  FADE-IN ON SCROLL (reveal.html)
-  Sections and research cards fade in gently as they scroll into view.
-  Skipped for visitors whose device asks for reduced motion, and
-  everything shows normally if JavaScript is off.
-  To turn it off: delete the include-after-body line in _quarto.yml.
--->
 <script>
 (function () {
+  // Fade sections and research cards in as they scroll into view.
+  // Skipped when the device asks for reduced motion.
   if (!("IntersectionObserver" in window)) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var targets = document.querySelectorAll(
