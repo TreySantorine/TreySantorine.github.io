@@ -82,15 +82,22 @@ In 2024, Florida passed HB 1365, banning public camping and sleeping across the 
 
 Committee: Kathryn Nowotny (chair), Amie Nielsen, Matthew Marr, Carter Koppelman
 
-Supported by the Institute for Research on Poverty (Dissertation Improvement Grant) and the National Alliance to End Homelessness (Baker Boyle Innovation Fund).
+Supported by a Dissertation Improvement Grant from the Institute for Research on Poverty.
 
 ## Current projects
 
 **CROSSROADS** (NIDA, RM1DA064518). A five-year, multi-site randomized controlled trial of a criminal legal partnership intervention. Research assistant, 2026–present.
 
-**Equitable Pathways from Unsheltered to Housing** (National Alliance to End Homelessness). Longitudinal interviews with people housed through Housing First programs, alongside ethnographic observation with outreach workers. Research assistant, 2025–present.
+**Equitable Pathways from Unsheltered to Housing** (National Alliance to End Homelessness). Longitudinal interviews with people housed through Housing First programs, alongside ethnographic observation with outreach workers. Part-time research assistant with Matthew Marr (Florida International University), 2025–present.
 
-**Telehealth Co-Response as Behavioral Health Deflection.** A mixed-methods evaluation of multisystem outcomes and implementation. Co-principal investigator, funded by a University of Miami Chen Family Population Health Pilot & Seed Grant, 2026.
+**Telehealth Co-Response as Behavioral Health Deflection.** A mixed-methods evaluation of multisystem outcomes and implementation. Co-principal investigator with Kathryn Nowotny, funded by a Chen Family Population Health Pilot & Seed Grant from the University of Miami Department of Public Health Sciences, 2026.
+
+## Funding
+
+- **Chen Family Population Health Pilot & Seed Grant**, Department of Public Health Sciences, University of Miami. Co-principal investigator (with Kathryn Nowotny). $12,000, 2026.
+- **Dissertation Improvement Grant**, Institute for Research on Poverty. $5,000, 2025.
+- **Baker Boyle Innovation Fund Grant**, National Alliance to End Homelessness. Principal investigator. $25,000, 2025.
+- **Summer Doctoral Microgrant**, University of Miami Graduate School. $5,000, 2024.
 
 ## Publications
 
@@ -122,7 +129,7 @@ The full list is in my [CV](cv.qmd).
 
 ## Approach
 
-I use a mixed-methods toolkit matched to the question at hand: ethnographic participant observation, in-depth and longitudinal qualitative interviews, content analysis, quantitative analysis including multiple regression, and community-engaged research. I work in R, Quarto, and Git, and teach these tools as a certified [Carpentries](https://carpentries.org) instructor.
+I use a mixed-methods toolkit matched to the question at hand: ethnographic participant observation, in-depth and longitudinal qualitative interviews, content analysis, quantitative analysis including multiple regression, and community-engaged research. I work in R, Quarto, and Git, and teach these tools as a certified Software Carpentry instructor with [The Carpentries](https://carpentries.org).
 
 <!--
   ADD A PICTURE (optional)

@@ -5,3 +5,7 @@
 .DS_Store
 
 **/*.quarto_ipynb
+
+# Word drafts (syllabi, CVs) stay local; only PDFs are published
+*.docx
+~$*

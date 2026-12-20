@@ -24,20 +24,24 @@ I have taught sociology and statistics at the University of Miami and inside a c
 
 ## Instructor of record
 
-### Applied Statistics
+### Applied Statistics for Journalism and Media Management (JMM 285)
 University of Miami · Fall 2026
 
 Descriptive and inferential statistics, from probability and sampling distributions through hypothesis testing and regression. Students work with real social science data, learn statistical software and reproducible workflows, and practice explaining results to non-technical audiences.
 
+[[Syllabus (PDF)]{.bi .bi-file-earmark-pdf}](files/syllabus-jmm285-applied-statistics-fall-2026.pdf){.btn .btn-outline-dark .btn-sm}
+
 ### Sociological Perspectives
-MetroWest Detention Center (men's facility), Miami · December 2024 – April 2025
+MetroWest Detention Facility (men's facility), Miami · December 2024 – April 2025
 
 An introductory sociology course taught inside a jail. I designed all course materials around the constraints of the setting, using trauma-informed teaching and examples relevant to carceral life to build discussion about social structures, inequality, and justice.
 
-### Introduction to Sociology
+### Introduction to Sociology (SOC 101)
 University of Miami · 2025
 
 Core sociological concepts, theories, and research methods, taught through active learning and discussion, with an introduction to survey design and data interpretation.
+
+[[Syllabus, Fall 2025 (PDF)]{.bi .bi-file-earmark-pdf}](files/syllabus-soc101-intro-sociology-fall-2025.pdf){.btn .btn-outline-dark .btn-sm}
 
 ## Teaching assistant
 
@@ -47,12 +51,12 @@ Core sociological concepts, theories, and research methods, taught through activ
 
 ## Teaching training
 
-- **Certified Instructor and Trainer**, [The Carpentries](https://carpentries.org), 2024–present: teaching researchers foundational coding and data skills in R, Python, the command line, and Git
+- **Certified Software Carpentry Instructor**, [The Carpentries](https://carpentries.org), 2024–present: teaching researchers foundational coding and data skills in R, Python, the command line, and Git
 - **Teaching Academy Fellow**, University of Miami, Fall 2024: a semester-long program in teaching excellence, including a supervised, evaluated teaching session and a teaching portfolio
 
 <!--
-  OPTIONAL: SYLLABI
-  To share a syllabus: make a "files" folder, upload the PDF there,
-  and add a line under the course, like this:
-  [Syllabus (PDF)](files/applied-statistics-syllabus.pdf)
+  SYLLABI
+  Syllabus PDFs live in the "files" folder. To add one, upload the PDF
+  there and copy a Syllabus button line from above, changing the
+  file name. Keep the Word versions out of this folder.
 -->
