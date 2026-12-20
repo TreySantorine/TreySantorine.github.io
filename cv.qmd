@@ -25,16 +25,15 @@ resources:
 <!-- You are now in PART 2: the page text. Comments look like this one. -->
 
 <!--
-  ADD YOUR CV
-  Right now this page shows a placeholder PDF.
+  UPDATING YOUR CV
+  The web copy of your CV has your phone number removed.
   1. Save your CV as a PDF and name it exactly: cv.pdf
   2. On GitHub, go to the main page of your repository
      (NOT the images folder).
   3. Click "Add file" > "Upload files" and drag in cv.pdf.
      It replaces the placeholder automatically.
-  4. Commit. Your new CV shows up in 1 to 2 minutes.
-
-  Updating your CV later? Repeat the same steps.
+  4. Click "Commit changes" at the bottom of the upload page. Your
+     new CV shows up in 1 to 2 minutes.
 -->
 
 [Download my CV (PDF)](cv.pdf){.btn .btn-primary}

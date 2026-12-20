@@ -34,70 +34,73 @@ title: "Research"
 
 Homelessness sits at the intersection of several institutions that rarely coordinate with one another: hospitals and clinics, shelters and social service agencies, police, courts, and jails. My research asks how people experiencing homelessness move between these systems, and how those encounters shape their health, their access to housing and support, and their exposure to criminalization.
 
-I'm especially interested in the everyday side of these institutions: how frontline workers make decisions, how people without housing make sense of and work around the systems meant to serve or manage them, and how policy plays out on the ground.
-
-<!-- FIXME: optional second paragraph, e.g. how you came to this work,
-     your fieldwork sites (Miami? West Palm Beach?), or your dissertation. -->
+I'm especially interested in the everyday side of these institutions: how frontline workers decide who qualifies for help, how people without housing make sense of and work around the systems meant to serve or manage them, and how policy plays out on the ground.
 
 ## Research areas
 
-**Homelessness and health.** How people experiencing homelessness access, or are kept from, medical care, and what happens when the emergency room becomes a primary point of contact.
+**Homelessness, health, and substance use.** How people experiencing homelessness access care and treatment, from syringe practices to HIV care after release from jail.
 
-**Social services.** How shelters, outreach teams, and service agencies sort, support, and sanction the people who rely on them.
+**Social services and eligibility.** How scarce resources push service providers to medicalize homelessness, sorting people by diagnosis to decide who qualifies for help.
 
-**The criminal legal system.** How policing, citations, and jail stays intersect with housing instability and the pathways in and out of homelessness.
+**Courts, policing, and criminalization.** How community courts, quality-of-life policing, and Florida's statewide camping ban govern unsheltered homelessness.
+
+## Dissertation
+
+**Statewide Criminalization: Florida's HB 1365 and the Governance of Unsheltered Homelessness**
+
+In 2024, Florida passed HB 1365, banning public camping and sleeping across the state. My dissertation examines how this law is being put into practice, and what it means for people living unsheltered and the agencies that serve them.
+
+Committee: Kathryn Nowotny (chair), Amie Nielsen, Matthew Marr, Carter Koppelman
+
+Supported by the Institute for Research on Poverty (Dissertation Improvement Grant) and the National Alliance to End Homelessness (Baker Boyle Innovation Fund).
+
+## Current projects
+
+**CROSSROADS** (NIDA, RM1DA064518). A five-year, multi-site randomized controlled trial of a criminal legal partnership intervention. Research assistant, 2026–present.
+
+**Equitable Pathways from Unsheltered to Housing** (National Alliance to End Homelessness). Longitudinal interviews with people housed through Housing First programs, alongside ethnographic observation with outreach workers. Research assistant, 2025–present.
+
+**Telehealth Co-Response as Behavioral Health Deflection.** A mixed-methods evaluation of multisystem outcomes and implementation. Co-principal investigator, funded by a University of Miami Chen Family Population Health Pilot & Seed Grant, 2026.
+
+## Publications
+
+**Santorine, T.**, Johnson, O., Chueng, T. A., Culbertson, K., Truong-Vu, K.-P., Mullins, B., Casanova, F., & Nowotny, K. M. (2026). "Discretion Is 99.9% of It": Confidentiality, Stigma, and Peer Navigation for HIV Care After Jail. *AIDS Care*.
+<!-- FIXME: add the DOI link once you have it, like: [doi](https://doi.org/...) -->
+
+### Under review
+
+- **Santorine, T.** Redefining Justice: Community Courts and Policing of Homelessness.
+- **Santorine, T.** Making Need Fit: Resource Scarcity, Eligibility Work and the Medicalization of Homelessness.
+- **Santorine, T.** On Reusing, Sharing and Exchanging Syringes.
+- Johnson, O., **Santorine, T.**, et al. Producing Disruption: How Jail Release Processes Shape HIV Care Continuity during Reentry.
+- Pasman, E., **Santorine, T.**, et al. Operationalizing Lived and Living Experience: Recommendations for the Intentional Engagement of People with Lived and Living Experience in Substance Use Research.
+- Kelly, M., Nielsen, A., **Santorine, T.**, & Ellison, C. The Role of Gendered Parenthood in Gun Attitudes and Behaviors.
+
+## Selected presentations
+
+- "Florida's Statewide Criminalization Law and Policing Unsheltered Homelessness." American Society of Criminology, Chicago, IL, November 2026; National Alliance to End Homelessness Research Conference (virtual), December 2026.
+- "Confidentiality, Stigma, and Peer Navigation for HIV Care After Jail." Academic Consortium on Criminal Justice Health, March 2026.
+- "Redefining Justice: Community Courts and Policing Homelessness." American Society of Criminology, Washington, DC, November 2025. *Outstanding Paper at the Doctoral Level, Southwestern Social Sciences Association, 2024.*
+
+The full list is in my [CV](cv.qmd).
+
+## Policy and public engagement
+
+- Lead author of a [National Alliance to End Homelessness](https://endhomelessness.org) letter to congressional leadership urging renewal of HUD Continuum of Care grants and protection of permanent supportive housing, co-signed by more than 100 researchers and practitioners (November 2025).
+- Interviewed for "Why do some homeless people in Miami turn down shelter? It's complicated," *Miami Herald*, April 2026.
+<!-- FIXME: link the Miami Herald article: put the title in [ ] and the web address in ( ) right after it. -->
 
 ## Approach
 
-I use a mixed-methods toolkit matched to the question at hand:
-
-- **Ethnographic participant observation** in the places where people and institutions meet
-- **In-depth qualitative interviews** with people experiencing homelessness and the workers who serve them
-- **Content analysis** of policy, media, and organizational documents
-- **Quantitative analysis**, including multiple regression
-- **Community-engaged research** in partnership with local organizations
+I use a mixed-methods toolkit matched to the question at hand: ethnographic participant observation, in-depth and longitudinal qualitative interviews, content analysis, quantitative analysis including multiple regression, and community-engaged research. I work in R, Quarto, and Git, and teach these tools as a certified [Carpentries](https://carpentries.org) instructor.
 
 <!--
   ADD A PICTURE (optional)
   A photo from the field (with permission, and nobody identifiable
-  without consent) or a figure from your work.
-  1. Upload it to the "images" folder.
-  2. Below this box, delete the two comment lines just above and
-     just below the picture line, so the picture shows.
-  3. Change images/placeholder.svg to your file name EXACTLY.
+  without consent) or a figure from your work. Upload it to the
+  "images" folder, then add a line like this one, with your file name:
+  ![Caption](images/your-file.jpg){fig-alt="Describe the picture" width="60%" fig-align="center"}
   More picture options: https://quarto.org/docs/authoring/figures.html
--->
-<!--
-![Caption: where or what this is](images/placeholder.svg){fig-alt="Describe the picture here" width="60%" fig-align="center"}
--->
-
-<!--
-  DISSERTATION / CURRENT PROJECTS
-  When you're ready, delete the opening and closing comment lines
-  around this section. Example format:
-
-## Current projects
-
-### Dissertation: [Working title]
-One or two sentences: the question, the setting, and the methods.
-Committee: Name (chair), Name, Name.
-
-### [Project name]
-One or two sentences. Collaborators: Name, Name.
--->
-
-<!--
-  PUBLICATIONS AND PRESENTATIONS
-  Same as above: delete the opening and closing comment lines to show it.
-  Put your name in bold so it's easy to spot. Example format:
-
-## Publications
-
-**Santorine, T.** and Coauthor, A. (2026). "Article title." *Journal Name* 12(3): 45-67. [Link](https://doi.org/...)
-
-## Presentations
-
-**Santorine, T.** (2026). "Talk title." Annual Meeting of the American Society of Criminology, City, ST.
 -->
 
 ## Find my work
@@ -105,6 +108,6 @@ One or two sentences. Collaborators: Name, Name.
 - [ORCID](https://orcid.org/0009-0000-4977-6414)
 - [GitHub](https://github.com/TreySantorine)
 - [Curriculum Vitae](cv.qmd)
-<!-- FIXME: add Google Scholar when you have a profile:
-- [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID)
--->
+
+<!-- To add Google Scholar later, add a line to the list above, like:
+     - [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID) -->

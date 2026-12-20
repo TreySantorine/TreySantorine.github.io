@@ -79,7 +79,7 @@ about:
   More: https://quarto.org/docs/authoring/markdown-basics.html
 -->
 
-I'm a doctoral candidate in the [Department of Sociology & Criminology](https://sociology.as.miami.edu/) at the University of Miami. I study how people experiencing homelessness navigate healthcare, social services, and the criminal legal system.
+I'm a doctoral candidate in the [Department of Sociology & Criminology](https://sociology.as.miami.edu/) at the University of Miami. I study how people experiencing homelessness navigate healthcare, social services, and the criminal legal system. My dissertation examines Florida's statewide law criminalizing unsheltered homelessness (HB 1365) and how it is reshaping local governance.
 
 My work draws on a mixed-methods toolkit: ethnographic participant observation, in-depth interviews, and content analysis, alongside quantitative approaches such as multiple regression, and community-engaged research.
 
@@ -90,9 +90,10 @@ Before graduate school, I worked as a sommelier and general manager of a fine di
 ## Find my work
 
 - [ORCID](https://orcid.org/0009-0000-4977-6414)
-<!-- FIXME: add Google Scholar when you have a profile:
-- [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID)
--->
+- [Curriculum Vitae](cv.qmd)
+
+<!-- To add Google Scholar later, add a line to the list above, like:
+     - [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID) -->
 
 <!--
   ORGANIZING YOUR WEBSITE
