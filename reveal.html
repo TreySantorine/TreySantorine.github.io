@@ -1,0 +1,35 @@
+<!--
+  FADE-IN ON SCROLL (reveal.html)
+  Sections and research cards fade in gently as they scroll into view.
+  Skipped for visitors whose device asks for reduced motion, and
+  everything shows normally if JavaScript is off.
+  To turn it off: delete the include-after-body line in _quarto.yml.
+-->
+<script>
+(function () {
+  if (!("IntersectionObserver" in window)) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var targets = document.querySelectorAll(
+    "main section.level2, .research-card, .about-entity"
+  );
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add("is-visible");
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  targets.forEach(function (el, i) {
+    // anything already on screen at load shows right away, no flash
+    var r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight * 0.9) return;
+    el.classList.add("reveal");
+    if (el.classList.contains("research-card")) {
+      var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.transitionDelay = (idx * 0.08) + "s";
+    }
+    io.observe(el);
+  });
+})();
+</script>

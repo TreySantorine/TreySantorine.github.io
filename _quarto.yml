@@ -71,7 +71,7 @@ website:
 # Two pieces work together:
 #
 # 1. THEME: the overall style (fonts, spacing, base colors).
-#    Change "cosmo" below to try another. Some to try:
+#    Change "lux" below to try another. Some to try:
 #    flatly, litera, lux, minty, sandstone, zephyr
 #
 # 2. custom.scss: your own colors and fonts, layered on top.
@@ -82,8 +82,10 @@ website:
 format:
   html:
     theme:
-      - cosmo
+      - lux
       - custom.scss
+    css: styles.css                  # research cards and other extras
+    include-after-body: reveal.html  # gentle fade-in as you scroll
 
     # ---- EXTRA PAGE OPTIONS (optional) ----
     # To turn one on, delete the # at the start of that line only.

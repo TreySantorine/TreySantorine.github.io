@@ -38,11 +38,41 @@ I'm especially interested in the everyday side of these institutions: how frontl
 
 ## Research areas
 
-**Homelessness, health, and substance use.** How people experiencing homelessness access care and treatment, from syringe practices to HIV care after release from jail.
+<!--
+  RESEARCH AREA CARDS
+  Each card is one block from ::: {.research-card} to its closing :::.
+  The icon line picks a picture: change "bi-heart-pulse" to any name
+  from https://icons.getbootstrap.com (keep the "bi-" at the front).
+  How the cards look is set in styles.css.
+-->
 
-**Social services and eligibility.** How scarce resources push service providers to medicalize homelessness, sorting people by diagnosis to decide who qualifies for help.
+::: {.research-cards .column-body-outset}
 
-**Courts, policing, and criminalization.** How community courts, quality-of-life policing, and Florida's statewide camping ban govern unsheltered homelessness.
+::: {.research-card}
+[]{.bi .bi-heart-pulse .card-icon aria-hidden="true"}
+
+### Health and substance use
+
+How people experiencing homelessness access care and treatment, from syringe practices to HIV care after release from jail.
+:::
+
+::: {.research-card}
+[]{.bi .bi-clipboard2-check .card-icon aria-hidden="true"}
+
+### Social services and eligibility
+
+How scarce resources push service providers to medicalize homelessness, sorting people by diagnosis to decide who qualifies for help.
+:::
+
+::: {.research-card}
+[]{.bi .bi-bank2 .card-icon aria-hidden="true"}
+
+### Courts, policing, and criminalization
+
+How community courts, quality-of-life policing, and Florida's statewide camping ban govern unsheltered homelessness.
+:::
+
+:::
 
 ## Dissertation
 

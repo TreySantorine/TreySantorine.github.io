@@ -27,8 +27,9 @@ subtitle: "Doctoral Candidate, Department of Sociology & Criminology, University
 image: images/headshot.jpg
 
 about:
-  template: jolla      # Layout. Other options: trestles, solana, marquee, broadside https://quarto.org/docs/websites/website-about.html
-  image-shape: round   # Other options: rounded, rectangle
+  template: trestles      # Layout. Other options: trestles, solana, marquee, broadside https://quarto.org/docs/websites/website-about.html
+  image-shape: rounded # Other options: round, rectangle
+  image-width: 16em    # how wide your photo is
   image-alt: "Portrait of Trey Santorine"
   links:               # Buttons under your photo. Delete any you don't use.
     - icon: envelope

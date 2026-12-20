@@ -29,15 +29,15 @@
 // Your main color is used for links and buttons.
 // Find one: https://htmlcolorcodes.com
 // Or build a palette: https://coolors.co
-$primary: #005030;   // UM green
+// $primary: #0021A5;
 
 
 // ---- STEP 2: THE MENU BAR ----------------------
 // The bar at the top of every page.
 // Tip: use your main color as the background and white text.
-$navbar-bg: #005030;   // background
-$navbar-fg: #ffffff;   // text and icons
-$navbar-hl: #F47321;   // the page you're on, and on mouse-over (UM orange)
+// $navbar-bg: #0021A5;   // background
+// $navbar-fg: #ffffff;   // text and icons
+// $navbar-hl: #FA4616;   // the page you're on, and on mouse-over
 
 
 // ---- STEP 3: PAGE COLORS -----------------------
@@ -55,9 +55,9 @@ $navbar-hl: #F47321;   // the page you're on, and on mouse-over (UM orange)
 // 2. Click "Get font", then "Get embed code", and choose "@import".
 // 3. Copy the web address inside url(...) and paste it below.
 // 4. Put the font name in quotes on the next line.
-@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@600&display=swap');
-$font-family-sans-serif: 'Source Sans 3', sans-serif;   // all text
-$headings-font-family: 'Source Serif 4', Georgia, serif; // headings only
+// @import url('https://fonts.googleapis.com/css2?family=Nunito&display=swap');
+// $font-family-sans-serif: 'Nunito', sans-serif;   // all text
+// $headings-font-family: 'Nunito', sans-serif;     // headings only
 // $font-size-base: 1.05rem;                        // text size (1rem = default)
 
 
@@ -71,7 +71,12 @@ $headings-font-family: 'Source Serif 4', Georgia, serif; // headings only
 // Tip: in your browser, right-click any part of your site and choose
 // "Inspect" to see what it's called, so you know what to style.
 //
-// Example: color your section headings. Delete the // on all 3 lines.
-h2 {
-  color: #005030;
+// Lux's bold is very light, so this makes bold text easier to spot.
+strong, b {
+  font-weight: 700;
 }
+
+// Example: color your section headings. Delete the // on all 3 lines.
+// h2 {
+//   color: #0021A5;
+// }
