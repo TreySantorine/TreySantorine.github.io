@@ -16,18 +16,18 @@ project:
   type: website
 
 website:
-  title: "Your Name"                          # FIXME: shows in the top-left corner
-  site-url: "https://YOUR-USERNAME.github.io" # FIXME: your GitHub username
+  title: "Trey Santorine"                          # FIXME: shows in the top-left corner
+  site-url: "https://TreySantorine.github.io" # FIXME: your GitHub username
 
   # ---- EXTRA SITE OPTIONS (optional) ------
   # To turn one on, delete the # at the start of that line only.
   # All site options: https://quarto.org/docs/reference/projects/websites.html
-  # favicon: images/favicon.png      # small icon in the browser tab
+   favicon: images/favicon.png      # small icon in the browser tab
   # search: false                    # hide the search box (on by default)
   # back-to-top-navigation: true     # "Back to top" link on long pages
-  # page-navigation: true            # Next/Previous links between pages
+   page-navigation: true            # Next/Previous links between pages
   # reader-mode: true                # button that hides the menu for easy reading
-  # open-graph: true                 # nicer previews when your link is shared
+   open-graph: true                 # nicer previews when your link is shared
   # repo-url: https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io
   # repo-actions: [source]           # "View source" link (needs repo-url above)
 
