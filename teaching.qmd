@@ -30,7 +30,7 @@ University of Miami · Fall 2026
 Descriptive and inferential statistics, from probability and sampling distributions through hypothesis testing and regression. Students work with real social science data, learn statistical software and reproducible workflows, and practice explaining results to non-technical audiences.
 
 ### Sociological Perspectives
-MetroWest Detention Center (men's facility), Miami · 2025 <!-- FIXME: your CV says "Dec. 2025 – Apr. 2025"; check the dates -->
+MetroWest Detention Center (men's facility), Miami · December 2024 – April 2025
 
 An introductory sociology course taught inside a jail. I designed all course materials around the constraints of the setting, using trauma-informed teaching and examples relevant to carceral life to build discussion about social structures, inequality, and justice.
 
@@ -49,7 +49,7 @@ Core sociological concepts, theories, and research methods, taught through activ
 
 - "Emotions in Qualitative Research." Qualitative Methods (621), Dr. Kim-Phuong Truong-Vu, University of Miami, April 2025
 - "Drug Policy in the 21st Century." Sociology of Drug Use (301), Dr. Jan Sokol-Katz, University of Miami, December 2024
-- "Politics & the Economy." Introduction to Sociology (101), Olivia Yoh, March 2023 <!-- FIXME: CV says University of Miami, but you were at FAU in March 2023; check -->
+- "Politics & the Economy." Introduction to Sociology (101), Olivia Yoh, University of Miami, March 2024
 - "Capitalism & Substance Use." Drugs & Society (321), Dr. Philip Hough, Florida Atlantic University, March and November 2022
 
 ## Teaching training
