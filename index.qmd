@@ -43,9 +43,9 @@ about:
     - icon: person-badge
       text: ORCID
       href: https://orcid.org/0009-0000-4977-6414
-    # - icon: linkedin                                # FIXME: add your LinkedIn link, then delete the # on these 3 lines
-    #   text: LinkedIn
-    #   href: https://www.linkedin.com/in/YOUR-NAME
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/trey-santorine-669449232/
 ---
 
 <!-- You are now in PART 2: the page text. Comments look like this one. -->

@@ -106,6 +106,7 @@ I use a mixed-methods toolkit matched to the question at hand: ethnographic part
 ## Find my work
 
 - [ORCID](https://orcid.org/0009-0000-4977-6414)
+- [LinkedIn](https://www.linkedin.com/in/trey-santorine-669449232/)
 - [GitHub](https://github.com/TreySantorine)
 - [Curriculum Vitae](cv.qmd)
 

@@ -57,6 +57,9 @@ website:
       - icon: github
         href: https://github.com/TreySantorine
         aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/trey-santorine-669449232/
+        aria-label: LinkedIn
       - icon: envelope
         href: mailto:tsantorine@miami.edu
         aria-label: Email
