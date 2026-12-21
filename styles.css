@@ -65,6 +65,77 @@
   color: var(--bs-secondary-color, inherit);
 }
 
+/* ---- Photo carousels (research page: CROSSROADS and conferences) ---- */
+/* --frame-h is how tall the photo area is; photos fit inside it uncropped. */
+.photo-carousel {
+  --frame-h: 28rem;
+  margin: 1.5rem 0 2.25rem;
+}
+
+@media (max-width: 576px) {
+  .photo-carousel { --frame-h: 20rem; }
+}
+
+.photo-carousel figure {
+  margin: 0;
+}
+
+.photo-carousel .carousel-frame {
+  height: var(--frame-h);
+  border-radius: 0.6rem;
+  overflow: hidden;
+  background: var(--bs-tertiary-bg, #f4f4f4);
+}
+
+.photo-carousel .carousel-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.photo-carousel figcaption {
+  margin-top: 0.65rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--bs-secondary-color, inherit);
+}
+
+/* arrows: dark circles over the photo, kept to the photo's height */
+.photo-carousel .carousel-control-prev,
+.photo-carousel .carousel-control-next {
+  bottom: auto;
+  height: var(--frame-h);
+  width: 4rem;
+  opacity: 0.85;
+}
+
+.photo-carousel .carousel-control-prev:hover,
+.photo-carousel .carousel-control-next:hover,
+.photo-carousel .carousel-control-prev:focus-visible,
+.photo-carousel .carousel-control-next:focus-visible {
+  opacity: 1;
+}
+
+.photo-carousel .carousel-control-prev-icon,
+.photo-carousel .carousel-control-next-icon {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.5);
+  background-size: 50%;
+}
+
+/* position dots under the caption instead of over the photo */
+.photo-carousel .carousel-indicators {
+  position: static;
+  margin: 0.6rem 0 0;
+}
+
+.photo-carousel .carousel-indicators [data-bs-target] {
+  background-color: var(--bs-body-color);
+}
+
 /* ---- Fade-in on scroll (turned on by reveal.html) ---- */
 .reveal {
   opacity: 0;

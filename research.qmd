@@ -88,6 +88,44 @@ Supported by a Dissertation Improvement Grant from the Institute for Research on
 
 **CROSSROADS** (NIDA, RM1DA064518). A five-year, multi-site randomized controlled trial of a criminal legal partnership intervention. Research assistant, 2026–present.
 
+<!--
+  CROSSROADS PHOTO CAROUSEL
+  Works just like the conference carousel further down this page:
+  see the notes above that one for how to add a photo. Photos live in images/crossroads.
+-->
+
+```{=html}
+<div id="crossroads-photos" class="carousel slide photo-carousel" aria-label="CROSSROADS photos">
+  <div class="carousel-inner">
+    <div class="carousel-item active"><figure>
+      <div class="carousel-frame"><img src="images/crossroads/duke_xroads.jpg" alt="Krystle Culbertson, Trey, and Kathryn Nowotny in front of a Duke Clinical Research Institute sign"></div>
+      <figcaption>With research assistant Krystle Culbertson and MPI Dr. Kathryn Nowotny at the Duke Clinical Research Institute</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/crossroads/xroads_team.jpg" loading="lazy" alt="Kathryn Nowotny, Captain Juan Velez, and Trey standing in front of a Lauderhill fire engine"></div>
+      <figcaption>With MPI Dr. Kathryn Nowotny and Captain Juan Velez, Lauderhill Fire Rescue</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/crossroads/xroads_firetruck.jpg" loading="lazy" alt="Trey sitting in the open cab of a Lauderhill fire engine"></div>
+      <figcaption>Site visit, Lauderhill Fire Rescue</figcaption>
+    </figure></div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#crossroads-photos" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous photo</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#crossroads-photos" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next photo</span>
+  </button>
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#crossroads-photos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Photo 1"></button>
+    <button type="button" data-bs-target="#crossroads-photos" data-bs-slide-to="1" aria-label="Photo 2"></button>
+    <button type="button" data-bs-target="#crossroads-photos" data-bs-slide-to="2" aria-label="Photo 3"></button>
+  </div>
+</div>
+```
+
 **Equitable Pathways from Unsheltered to Housing** (National Alliance to End Homelessness). Longitudinal interviews with people housed through Housing First programs and ethnographic observation with outreach workers. Research assistant with Matthew Marr (Florida International University), 2025–present.
 
 **Telehealth Co-Response as Behavioral Health Deflection.** A mixed-methods evaluation of implementation and outcomes across multiple systems. Co-principal investigator with Kathryn Nowotny, 2026 (Chen Family Population Health Pilot & Seed Grant).
@@ -120,6 +158,72 @@ Supported by a Dissertation Improvement Grant from the Institute for Research on
 - "Redefining Justice: Community Courts and Policing of Homelessness." American Society of Criminology, Washington, DC, November 2025. (*This paper won the Outstanding Paper at the Doctoral Level award, Southwestern Social Sciences Association, 2024.*)
 
 The full list is in my [CV](cv.qmd).
+
+<!--
+  CONFERENCE PHOTO CAROUSEL
+  Each photo is one <div class="carousel-item"> block, from that line to its closing </div>.
+  Only the first block also says "active": that's the photo shown first.
+  TO ADD A PHOTO:
+  1. Save it as a .jpg in images/conferences (phones save .heic, which most browsers can't show).
+     About 1600 pixels on the long side is plenty.
+  2. Copy one carousel-item block, then change the file name, the alt text
+     (describe the picture for people who can't see it), and the caption.
+  3. Copy one <button> line in "carousel-indicators" and add 1 to its number in
+     both places it appears (data-bs-slide-to and the "Photo" label).
+  How both carousels look is set in styles.css (the "Photo carousels" part).
+-->
+
+```{=html}
+<div id="conference-photos" class="carousel slide photo-carousel" aria-label="Conference photos">
+  <div class="carousel-inner">
+    <div class="carousel-item active"><figure>
+      <div class="carousel-frame"><img src="images/conferences/asc_2026.jpg" alt="Margaret Kelly, Amie Nielsen, and Trey in front of the American Society of Criminology 2026 backdrop"></div>
+      <figcaption>With collaborators Dr. Amie Nielsen (University of Miami) and Dr. Margaret Kelly (University of Kansas), American Society of Criminology, Chicago, 2026</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/conferences/sicss_fau.jpg" loading="lazy" alt="Trey standing beside a Summer Institute in Computational Social Science banner"></div>
+      <figcaption>Summer Institute in Computational Social Science, Florida Atlantic University, 2026</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/conferences/accjh_presentation.jpg" loading="lazy" alt="Trey presenting a slide titled Confidentiality, Stigma, and Peer Navigation for HIV Care After Jail"></div>
+      <figcaption>Presenting on HIV care after jail, Academic Consortium on Criminal Justice Health, Atlanta, 2026</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/conferences/accjh_photo.jpg" loading="lazy" alt="Five panelists seated on stage beneath an Academic Consortium on Criminal Justice Health screen"></div>
+      <figcaption>Panel at the Academic Consortium on Criminal Justice Health, Atlanta, 2026</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/conferences/asc_2025.jpg" loading="lazy" alt="Trey in front of the American Society of Criminology 2025 backdrop"></div>
+      <figcaption>American Society of Criminology, Washington, DC, 2025</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/conferences/naeh_2025.jpg" loading="lazy" alt="Trey in front of a National Alliance to End Homelessness backdrop"></div>
+      <figcaption>National Alliance to End Homelessness, 2025</figcaption>
+    </figure></div>
+    <div class="carousel-item"><figure>
+      <div class="carousel-frame"><img src="images/conferences/nij_2024.jpg" loading="lazy" alt="Trey in front of a National Institute of Justice backdrop"></div>
+      <figcaption>National Institute of Justice, 2024</figcaption>
+    </figure></div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#conference-photos" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous photo</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#conference-photos" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next photo</span>
+  </button>
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#conference-photos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Photo 1"></button>
+    <button type="button" data-bs-target="#conference-photos" data-bs-slide-to="1" aria-label="Photo 2"></button>
+    <button type="button" data-bs-target="#conference-photos" data-bs-slide-to="2" aria-label="Photo 3"></button>
+    <button type="button" data-bs-target="#conference-photos" data-bs-slide-to="3" aria-label="Photo 4"></button>
+    <button type="button" data-bs-target="#conference-photos" data-bs-slide-to="4" aria-label="Photo 5"></button>
+    <button type="button" data-bs-target="#conference-photos" data-bs-slide-to="5" aria-label="Photo 6"></button>
+    <button type="button" data-bs-target="#conference-photos" data-bs-slide-to="6" aria-label="Photo 7"></button>
+  </div>
+</div>
+```
 
 ## Policy and public engagement
 
